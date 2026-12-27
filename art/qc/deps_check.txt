@@ -1,0 +1,12 @@
+ADVENTURE-PACK-KQ4 DEPS & PACK CHECK
+====================================
+2026-12-28T07:36:55+09:00
+
+--- tests/test_pack.lua ---
+PACK kq4 tests: 15 passed, 0 failed
+
+--- pyro-adventure validate.lua ---
+VALIDATE /home/bc/.openclaw/workspace/pyro-adventure-pack-kq4: PASS (errors=0 warnings=0)
+
+--- pyro-adventure core/packs_scan.lua check ---
+PENDING: core/packs_scan.lua not yet created by agy2
